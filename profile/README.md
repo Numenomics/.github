@@ -1,6 +1,12 @@
 # Numenomics
 
+<img align="right" src="../assets/branding/numenomics-logo.webp" alt="Hand-painted Numenomics logo of a snail pulling a plow under the Big Dipper" width="160" height="160">
+
 Open research, benchmarks, and tooling for Bayesian inference. Visit [numenomics.com](https://numenomics.com).
+
+The logo was painted by my [lovely mom](https://www.artandfun.net/).
+
+<br clear="right">
 
 ## Sites
 
